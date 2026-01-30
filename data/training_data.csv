@@ -1,0 +1,544 @@
+description,category,priority
+parking space insufficient in my hostel room,OTHER,LOW
+medical room locked unavailable in my hostel room,MEDICAL,LOW
+urgent table wobbling need repair please fix immediately,FURNITURE,MEDIUM
+lift broken stuck on floor,OTHER,MEDIUM
+urgent network signal very weak please fix immediately,INTERNET,LOW
+proxy server not responding,INTERNET,LOW
+window grill bars loose,SECURITY,LOW
+wifi signal dropping every 5 minutes,INTERNET,LOW
+mattress spring poking uncomfortable,FURNITURE,LOW
+basin tap stuck cannot turn in my hostel room,PLUMBING,LOW
+bathroom flooding due to pipe leak,PLUMBING,HIGH
+menu repetitive boring everyday same in my hostel room,MESS_FOOD,LOW
+complaint box full not emptied in my hostel room,OTHER,LOW
+wifi range not reaching room,INTERNET,LOW
+urgent bathroom flooding due to pipe leak please fix immediately,PLUMBING,HIGH
+laundry machine not working,OTHER,MEDIUM
+urgent health checkup pending long time please fix immediately,MEDICAL,LOW
+stagnant water in cooler breeding mosquitoes,CLEANLINESS,LOW
+urgent caterer staff not wearing gloves please fix immediately,MESS_FOOD,LOW
+iron press not heating in my hostel room,OTHER,LOW
+unable to browse websites,INTERNET,LOW
+allergic reaction need treatment,MEDICAL,MEDIUM
+urgent flush tank leaking water onto floor please fix immediately,PLUMBING,LOW
+urgent door lock jammed cannot open please fix immediately,FURNITURE,LOW
+main water line burst flooding corridor in my hostel room,PLUMBING,HIGH
+bathroom sink drain blocked,PLUMBING,LOW
+undercooked chicken served,MESS_FOOD,LOW
+book shelf pulling away from wall in my hostel room,FURNITURE,LOW
+geyser not heating water,PLUMBING,LOW
+urgent walls stained with spit or dirt please fix immediately,CLEANLINESS,LOW
+total internet blackout in block,INTERNET,LOW
+urgent short circuit causing fire sparks emergency please fix immediately,ELECTRICAL,EMERGENCY
+high ping making study impossible,INTERNET,LOW
+door lock jammed cannot open,FURNITURE,LOW
+urgent bleeding heavily from deep cut please fix immediately,MEDICAL,LOW
+injury need immediate attention help in my hostel room,MEDICAL,EMERGENCY
+wifi broken in room,INTERNET,MEDIUM
+bed making creaking noise in my hostel room,FURNITURE,LOW
+urgent door handle came off in hand please fix immediately,FURNITURE,LOW
+lighting poor in corridor unsafe in my hostel room,SECURITY,LOW
+bleeding heavily from deep cut,MEDICAL,LOW
+require doctor urgent health issue,MEDICAL,MEDIUM
+harassment incident near entrance,SECURITY,LOW
+bathroom floor always wet leakage problem in my hostel room,PLUMBING,MEDIUM
+window pane cracked need replacement in my hostel room,FURNITURE,MEDIUM
+unauthorized person entering hostel in my hostel room,SECURITY,LOW
+wifi password not working in my hostel room,INTERNET,MEDIUM
+common room tv remote missing,OTHER,LOW
+circuit breaker keeps tripping in my hostel room,ELECTRICAL,LOW
+fire alarm not functioning in my hostel room,SECURITY,EMERGENCY
+switchboard loose falling off,ELECTRICAL,LOW
+notice board information outdated in my hostel room,OTHER,LOW
+cupboard door hinge broken,FURNITURE,MEDIUM
+router lights blinking red,INTERNET,LOW
+electric shock from wet wall switch in my hostel room,ELECTRICAL,HIGH
+water pressure very low in room in my hostel room,PLUMBING,LOW
+bathroom floor always wet leakage problem,PLUMBING,MEDIUM
+injury require immediate attention help,MEDICAL,EMERGENCY
+urgent theft reported in wing b please fix immediately,SECURITY,LOW
+urgent parking space insufficient please fix immediately,OTHER,LOW
+power cut affecting single room only in my hostel room,ELECTRICAL,LOW
+urgent fan speed regulator broken please fix immediately,ELECTRICAL,MEDIUM
+study table lamp broken,FURNITURE,MEDIUM
+room key lost require replacement,SECURITY,MEDIUM
+urgent circuit breaker keeps tripping please fix immediately,ELECTRICAL,LOW
+gym fan not working in my hostel room,OTHER,MEDIUM
+mirror hanging loose may fall,FURNITURE,LOW
+urgent pest control needed for bed bugs please fix immediately,CLEANLINESS,MEDIUM
+mirror hanging loose may fall in my hostel room,FURNITURE,LOW
+urgent curtain rod bracket loose please fix immediately,FURNITURE,LOW
+urgent chair armrest broken sharp edge please fix immediately,FURNITURE,MEDIUM
+network cable cut or broken,INTERNET,MEDIUM
+urgent garbage not collected for days please fix immediately,CLEANLINESS,LOW
+feeling sick require medical help,MEDICAL,EMERGENCY
+no water supply in the entire wing in my hostel room,PLUMBING,LOW
+network signal very weak,INTERNET,LOW
+bathroom extremely dirty requires cleaning,CLEANLINESS,MEDIUM
+cannot connect to hostel wifi,INTERNET,LOW
+urgent basin tap stuck cannot turn please fix immediately,PLUMBING,LOW
+food served cold not hot,MESS_FOOD,LOW
+urgent exposed electrical wires in corridor please fix immediately,ELECTRICAL,LOW
+common room tv remote missing in my hostel room,OTHER,LOW
+voltage fluctuation damaging devices,ELECTRICAL,LOW
+urgent cctv camera not working please fix immediately,SECURITY,MEDIUM
+first aid box empty no supplies,MEDICAL,LOW
+water leaking from tap in bathroom,PLUMBING,LOW
+basin tap stuck cannot turn,PLUMBING,LOW
+washroom extremely smelly unbearable,CLEANLINESS,LOW
+fan speed regulator broken,ELECTRICAL,MEDIUM
+vegetables rotten smell bad in my hostel room,MESS_FOOD,LOW
+shower head broken require replacement,PLUMBING,MEDIUM
+almirah shelves collapsed,FURNITURE,EMERGENCY
+vegetables rotten smell bad,MESS_FOOD,LOW
+milk expired sour taste in my hostel room,MESS_FOOD,LOW
+urgent dustbin overflowing for week please fix immediately,CLEANLINESS,LOW
+guard sleeping during duty hours in my hostel room,SECURITY,LOW
+food quality extremely poor inedible,MESS_FOOD,LOW
+urgent main gate lock broken please fix immediately,SECURITY,MEDIUM
+no water supply in the entire wing,PLUMBING,LOW
+urgent stagnant water in cooler breeding mosquitoes please fix immediately,CLEANLINESS,LOW
+feeling sick need medical help,MEDICAL,EMERGENCY
+water flooding whole floor emergency help,PLUMBING,EMERGENCY
+urgent ambulance contact number missing please fix immediately,MEDICAL,LOW
+main power board on fire,ELECTRICAL,EMERGENCY
+urgent severe stomach ache needs doctor please fix immediately,MEDICAL,MEDIUM
+urgent toilet flush not working properly please fix immediately,PLUMBING,MEDIUM
+floor sticky needs mopping,CLEANLINESS,MEDIUM
+wardrobe door fell off hinges,FURNITURE,LOW
+video calls lagging buffering in my hostel room,INTERNET,LOW
+urgent dns error cannot access sites please fix immediately,INTERNET,LOW
+tap dripping continuously wasting water in my hostel room,PLUMBING,LOW
+urgent inverter beeping continuously please fix immediately,ELECTRICAL,LOW
+drinking water cooler filter dirty in my hostel room,OTHER,LOW
+urgent food served cold not hot please fix immediately,MESS_FOOD,LOW
+found insect in food emergency in my hostel room,MESS_FOOD,EMERGENCY
+table wobbling need repair in my hostel room,FURNITURE,MEDIUM
+gym fan broken,OTHER,MEDIUM
+urgent wifi keeps disconnecting repeatedly please fix immediately,INTERNET,LOW
+urgent wifi not working in room please fix immediately,INTERNET,MEDIUM
+urgent spider webs everywhere ceiling please fix immediately,CLEANLINESS,LOW
+internet down since morning in my hostel room,INTERNET,LOW
+router not responding require restart,INTERNET,MEDIUM
+urgent common room ac leaking please fix immediately,OTHER,LOW
+urgent tube light needs replacement please fix immediately,ELECTRICAL,MEDIUM
+suspicious package found near stairs in my hostel room,SECURITY,LOW
+ethernet connection not detecting,INTERNET,LOW
+medicine not available pharmacy in my hostel room,MEDICAL,LOW
+urgent ethernet connection not detecting please fix immediately,INTERNET,LOW
+urgent fire alarm not functioning please fix immediately,SECURITY,EMERGENCY
+urgent wardrobe door fell off hinges please fix immediately,FURNITURE,LOW
+room key lost need replacement,SECURITY,MEDIUM
+gym fan not working,OTHER,MEDIUM
+security guard absent at night,SECURITY,LOW
+urgent book shelf pulling away from wall please fix immediately,FURNITURE,LOW
+urgent window grill rusted and loose please fix immediately,FURNITURE,LOW
+urgent room key lost need replacement please fix immediately,SECURITY,MEDIUM
+electrical board making buzzing sound in my hostel room,ELECTRICAL,LOW
+door lock jammed cannot open in my hostel room,FURNITURE,LOW
+fire extinguisher expired in my hostel room,SECURITY,EMERGENCY
+need doctor urgent health issue in my hostel room,MEDICAL,MEDIUM
+urgent fire extinguisher expired please fix immediately,SECURITY,EMERGENCY
+water flooding whole floor emergency help in my hostel room,PLUMBING,EMERGENCY
+laundry machine not working in my hostel room,OTHER,MEDIUM
+flush tank leaking water onto floor,PLUMBING,LOW
+urgent mirror hanging loose may fall please fix immediately,FURNITURE,LOW
+litter scattered near hostel entrance,CLEANLINESS,LOW
+urgent electrical short circuit smell burning please fix immediately,ELECTRICAL,HIGH
+urgent floor sticky needs mopping please fix immediately,CLEANLINESS,MEDIUM
+almirah shelves collapsed in my hostel room,FURNITURE,EMERGENCY
+harassment incident near entrance in my hostel room,SECURITY,LOW
+bathroom sink drain blocked in my hostel room,PLUMBING,LOW
+room lights completely dead,ELECTRICAL,LOW
+urgent mold growing on walls bathroom please fix immediately,CLEANLINESS,LOW
+cockroaches in room need pest control,CLEANLINESS,MEDIUM
+table wobbling require repair,FURNITURE,MEDIUM
+urgent electric shock from wet wall switch please fix immediately,ELECTRICAL,HIGH
+urgent chair leg loose unstable please fix immediately,FURNITURE,LOW
+urgent hostel timing rules unclear please fix immediately,OTHER,LOW
+high fever and shivering,MEDICAL,LOW
+fire extinguisher expired,SECURITY,EMERGENCY
+rats seen in common area in my hostel room,CLEANLINESS,LOW
+drawer handle broken missing in my hostel room,FURNITURE,MEDIUM
+circuit breaker keeps tripping,ELECTRICAL,LOW
+food lacking salt taste bland,MESS_FOOD,LOW
+water pressure extremely low in room,PLUMBING,LOW
+exposed electrical wires in corridor in my hostel room,ELECTRICAL,LOW
+toilet flush broken properly,PLUMBING,MEDIUM
+unpleasant odor coming from drain,CLEANLINESS,LOW
+urgent switchboard loose falling off please fix immediately,ELECTRICAL,LOW
+ac remote not responding,ELECTRICAL,LOW
+main water line burst flooding corridor,PLUMBING,HIGH
+urgent internet speed very slow please fix immediately,INTERNET,LOW
+wifi password not working,INTERNET,MEDIUM
+inverter beeping continuously in my hostel room,ELECTRICAL,LOW
+urgent toilet seat broken unhygienic please fix immediately,CLEANLINESS,MEDIUM
+pest control requireed for bed bugs,CLEANLINESS,MEDIUM
+urgent rotten fruit served in breakfast please fix immediately,MESS_FOOD,LOW
+desk drawer stuck cannot open,FURNITURE,LOW
+urgent vegetables rotten smell bad please fix immediately,MESS_FOOD,LOW
+ambulance contact number missing in my hostel room,MEDICAL,LOW
+electrical short circuit smell burning,ELECTRICAL,HIGH
+network signal very weak in my hostel room,INTERNET,LOW
+ants infestation in cupboard in my hostel room,CLEANLINESS,LOW
+severe stomach ache requires doctor,MEDICAL,MEDIUM
+tap dripping continuously wasting water,PLUMBING,LOW
+flies swarming over food area,MESS_FOOD,LOW
+dustbin overflowing for week,CLEANLINESS,LOW
+urgent no water supply in the entire wing please fix immediately,PLUMBING,LOW
+dns error cannot access sites in my hostel room,INTERNET,LOW
+sewage backup in bathroom drain,PLUMBING,LOW
+rats seen in common area,CLEANLINESS,LOW
+rice undercooked hard in my hostel room,MESS_FOOD,LOW
+shower head broken need replacement,PLUMBING,MEDIUM
+spider webs everywhere ceiling in my hostel room,CLEANLINESS,LOW
+cannot connect to hostel wifi in my hostel room,INTERNET,LOW
+wifi not working in room,INTERNET,MEDIUM
+library books not returned in my hostel room,OTHER,LOW
+stale food served yesterday leftover,MESS_FOOD,LOW
+urgent mattress spring poking uncomfortable please fix immediately,FURNITURE,LOW
+stagnant water in cooler breeding mosquitoes in my hostel room,CLEANLINESS,LOW
+electrical board making buzzing sound,ELECTRICAL,LOW
+room lights completely dead in my hostel room,ELECTRICAL,LOW
+urgent lighting poor in corridor unsafe please fix immediately,SECURITY,LOW
+charging point sparking dangerous,ELECTRICAL,HIGH
+hot water not available in morning,PLUMBING,LOW
+urgent water pressure very low in room please fix immediately,PLUMBING,LOW
+urgent asthma attack urgent medical help please fix immediately,MEDICAL,EMERGENCY
+food poisoning after dinner emergency,MESS_FOOD,EMERGENCY
+electric shock from wet wall switch,ELECTRICAL,HIGH
+notice board information outdated,OTHER,LOW
+urgent common room tv remote missing please fix immediately,OTHER,LOW
+caterer staff not wearing gloves,MESS_FOOD,LOW
+menu repetitive boring everyday same,MESS_FOOD,LOW
+plates not washed properly greasy in my hostel room,MESS_FOOD,LOW
+urgent water flooding whole floor emergency help please fix immediately,PLUMBING,EMERGENCY
+urgent bathroom sink drain blocked please fix immediately,PLUMBING,LOW
+bed frame broken dangerous in my hostel room,FURNITURE,HIGH
+urgent ac remote not responding please fix immediately,ELECTRICAL,LOW
+fever thermometer broken,MEDICAL,MEDIUM
+geyser not heating water in my hostel room,PLUMBING,LOW
+breakfast timing too early in my hostel room,MESS_FOOD,LOW
+drinking water tastes like chlorine in my hostel room,MESS_FOOD,LOW
+walls stained with spit or dirt in my hostel room,CLEANLINESS,LOW
+mattress spring poking uncomfortable in my hostel room,FURNITURE,LOW
+urgent water cooler not working please fix immediately,MESS_FOOD,MEDIUM
+feeling sick need medical help in my hostel room,MEDICAL,EMERGENCY
+medical room locked unavailable,MEDICAL,LOW
+water cooler not working in my hostel room,MESS_FOOD,MEDIUM
+internet down since morning,INTERNET,LOW
+food served cold not hot in my hostel room,MESS_FOOD,LOW
+charging point sparking dangerous in my hostel room,ELECTRICAL,HIGH
+common room ac leaking,OTHER,LOW
+hot water not available in morning in my hostel room,PLUMBING,LOW
+urgent cockroaches in room need pest control please fix immediately,CLEANLINESS,MEDIUM
+urgent fire alarm ringing smoke detected please fix immediately,SECURITY,EMERGENCY
+window glass covered thick dust in my hostel room,CLEANLINESS,LOW
+urgent geyser not heating water please fix immediately,PLUMBING,LOW
+chair leg loose unstable,FURNITURE,LOW
+breakfast timing too early,MESS_FOOD,LOW
+mold growing on walls bathroom in my hostel room,CLEANLINESS,LOW
+ambulance contact number missing,MEDICAL,LOW
+chair armrest broken sharp edge,FURNITURE,MEDIUM
+asthma attack urgent medical help,MEDICAL,EMERGENCY
+first aid box empty no supplies in my hostel room,MEDICAL,LOW
+urgent unauthorized person entering hostel please fix immediately,SECURITY,LOW
+floor sticky needs mopping in my hostel room,CLEANLINESS,MEDIUM
+urgent rice undercooked hard please fix immediately,MESS_FOOD,LOW
+table wobbling need repair,FURNITURE,MEDIUM
+rice undercooked hard,MESS_FOOD,LOW
+lift not working stuck on floor,OTHER,MEDIUM
+hostel timing rules unclear,OTHER,LOW
+urgent water overflowing from tank please fix immediately,PLUMBING,LOW
+wifi password broken,INTERNET,MEDIUM
+dns error cannot access sites,INTERNET,LOW
+flies swarming over food area in my hostel room,MESS_FOOD,LOW
+urgent iron press not heating please fix immediately,OTHER,LOW
+gym equipment broken in my hostel room,OTHER,MEDIUM
+rotten fruit served in breakfast,MESS_FOOD,LOW
+urgent router not responding need restart please fix immediately,INTERNET,MEDIUM
+urgent router lights blinking red please fix immediately,INTERNET,LOW
+urgent mess utensils dirty unhygienic please fix immediately,MESS_FOOD,LOW
+strangers roaming corridor suspicious in my hostel room,SECURITY,LOW
+urgent bed sheets not changed long time please fix immediately,CLEANLINESS,LOW
+urgent library books not returned please fix immediately,OTHER,LOW
+urgent feeling sick need medical help please fix immediately,MEDICAL,EMERGENCY
+urgent medical room locked unavailable please fix immediately,MEDICAL,LOW
+internet speed extremely slow,INTERNET,LOW
+exposed electrical wires in corridor,ELECTRICAL,LOW
+theft reported in wing b,SECURITY,LOW
+urgent main power board on fire please fix immediately,ELECTRICAL,EMERGENCY
+health checkup pending long time in my hostel room,MEDICAL,LOW
+pest control needed for bed bugs,CLEANLINESS,MEDIUM
+milk expired sour taste,MESS_FOOD,LOW
+urgent found insect in food emergency please fix immediately,MESS_FOOD,EMERGENCY
+cupboard door hinge broken in my hostel room,FURNITURE,MEDIUM
+cockroaches in room need pest control in my hostel room,CLEANLINESS,MEDIUM
+food quantity insufficient in my hostel room,MESS_FOOD,LOW
+student fainted in the corridor emergency,MEDICAL,EMERGENCY
+urgent washroom very smelly unbearable please fix immediately,CLEANLINESS,LOW
+urgent flies swarming over food area please fix immediately,MESS_FOOD,LOW
+fan making loud grinding noise,ELECTRICAL,LOW
+boundary wall broken gap in my hostel room,SECURITY,MEDIUM
+drain pipe making gurgling sound in my hostel room,PLUMBING,LOW
+urgent window glass covered thick dust please fix immediately,CLEANLINESS,LOW
+health checkup pending long time,MEDICAL,LOW
+cctv camera not working in my hostel room,SECURITY,MEDIUM
+injury need immediate attention help,MEDICAL,EMERGENCY
+urgent proxy server not responding please fix immediately,INTERNET,LOW
+ethernet connection not detecting in my hostel room,INTERNET,LOW
+room door lock not secure,SECURITY,LOW
+urgent breakfast timing too early please fix immediately,MESS_FOOD,LOW
+book shelf pulling away from wall,FURNITURE,LOW
+medicine not available pharmacy,MEDICAL,LOW
+urgent extension cord burnt smell please fix immediately,ELECTRICAL,HIGH
+urgent boundary wall broken gap please fix immediately,SECURITY,MEDIUM
+curtain rod bracket loose,FURNITURE,LOW
+urgent room door lock not secure please fix immediately,SECURITY,LOW
+litter scattered near hostel entrance in my hostel room,CLEANLINESS,LOW
+menu repetitive boring eextremelyday same,MESS_FOOD,LOW
+unauthorized person entering hostel,SECURITY,LOW
+urgent tap dripping continuously wasting water please fix immediately,PLUMBING,LOW
+shower water coming out dirty in my hostel room,PLUMBING,LOW
+short circuit causing fire sparks emergency in my hostel room,ELECTRICAL,EMERGENCY
+wifi signal dropping every 5 minutes in my hostel room,INTERNET,LOW
+cupboard lock replaced as key lost in my hostel room,FURNITURE,MEDIUM
+food quality very poor inedible in my hostel room,MESS_FOOD,LOW
+router lights blinking red in my hostel room,INTERNET,LOW
+room door lock not secure in my hostel room,SECURITY,LOW
+wifi range not reaching room in my hostel room,INTERNET,LOW
+hostel gate left open,SECURITY,LOW
+urgent total internet blackout in block please fix immediately,INTERNET,LOW
+ac remote not responding in my hostel room,ELECTRICAL,LOW
+urgent lost my wallet in common area please fix immediately,SECURITY,LOW
+fan speed regulator broken in my hostel room,ELECTRICAL,MEDIUM
+boundary wall broken gap,SECURITY,MEDIUM
+urgent suspicious package found near stairs please fix immediately,SECURITY,LOW
+student fainted in the corridor emergency in my hostel room,MEDICAL,EMERGENCY
+urgent security guard absent at night please fix immediately,SECURITY,LOW
+urgent menu repetitive boring everyday same please fix immediately,MESS_FOOD,LOW
+network signal extremely weak,INTERNET,LOW
+mess utensils dirty unhygienic in my hostel room,MESS_FOOD,LOW
+study table lamp not working in my hostel room,FURNITURE,MEDIUM
+urgent unpleasant odor coming from drain please fix immediately,CLEANLINESS,LOW
+urgent food poisoning after dinner emergency please fix immediately,MESS_FOOD,EMERGENCY
+urgent plates not washed properly greasy please fix immediately,MESS_FOOD,LOW
+wifi signal dropping eextremely 5 minutes,INTERNET,LOW
+plates not washed properly greasy,MESS_FOOD,LOW
+shower head broken need replacement in my hostel room,PLUMBING,MEDIUM
+proxy server not responding in my hostel room,INTERNET,LOW
+wardrobe door fell off hinges in my hostel room,FURNITURE,LOW
+urgent almirah shelves collapsed please fix immediately,FURNITURE,EMERGENCY
+urgent lan cable port damaged please fix immediately,INTERNET,LOW
+severe stomach ache needs doctor,MEDICAL,MEDIUM
+window grill bars loose in my hostel room,SECURITY,LOW
+urgent electrical board making buzzing sound please fix immediately,ELECTRICAL,LOW
+urgent allergic reaction need treatment please fix immediately,MEDICAL,MEDIUM
+network cable cut or broken in my hostel room,INTERNET,MEDIUM
+parking space insufficient,OTHER,LOW
+urgent wifi password not working please fix immediately,INTERNET,MEDIUM
+suspicious package found near stairs,SECURITY,LOW
+urgent drain pipe making gurgling sound please fix immediately,PLUMBING,LOW
+urgent bathroom extremely dirty needs cleaning please fix immediately,CLEANLINESS,MEDIUM
+tube light needs replacement in my hostel room,ELECTRICAL,MEDIUM
+drinking water tastes like chlorine,MESS_FOOD,LOW
+main gate lock broken,SECURITY,MEDIUM
+vending machine ate my money in my hostel room,OTHER,LOW
+urgent room lights completely dead please fix immediately,ELECTRICAL,LOW
+urgent emergency exit blocked please fix immediately,SECURITY,EMERGENCY
+chair armrest broken sharp edge in my hostel room,FURNITURE,MEDIUM
+urgent bed frame broken dangerous please fix immediately,FURNITURE,HIGH
+emergency exit blocked,SECURITY,EMERGENCY
+lift not working stuck on floor in my hostel room,OTHER,MEDIUM
+bed sheets not changed long time in my hostel room,CLEANLINESS,LOW
+urgent medicine not available pharmacy please fix immediately,MEDICAL,LOW
+urgent lift not working stuck on floor please fix immediately,OTHER,MEDIUM
+water cooler not working,MESS_FOOD,MEDIUM
+urgent stale food served yesterday leftover please fix immediately,MESS_FOOD,LOW
+severe stomach ache needs doctor in my hostel room,MEDICAL,MEDIUM
+fire alarm not functioning,SECURITY,EMERGENCY
+water cooler broken,MESS_FOOD,MEDIUM
+washroom very smelly unbearable,CLEANLINESS,LOW
+drinking water cooler filter dirty,OTHER,LOW
+lan cable port damaged,INTERNET,LOW
+drain clogged with hair dirt in my hostel room,CLEANLINESS,LOW
+window pane cracked need replacement,FURNITURE,MEDIUM
+voltage fluctuation damaging devices in my hostel room,ELECTRICAL,LOW
+bathroom flooding due to pipe leak in my hostel room,PLUMBING,HIGH
+undercooked chicken served in my hostel room,MESS_FOOD,LOW
+gym equipment broken,OTHER,MEDIUM
+drain pipe making gurgling sound,PLUMBING,LOW
+short circuit causing fire sparks emergency,ELECTRICAL,EMERGENCY
+tube light needs replacement,ELECTRICAL,MEDIUM
+urgent water leaking from tap in bathroom please fix immediately,PLUMBING,LOW
+need doctor urgent health issue,MEDICAL,MEDIUM
+urgent hostel gate left open please fix immediately,SECURITY,LOW
+urgent cupboard lock replaced as key lost please fix immediately,FURNITURE,MEDIUM
+electrical short circuit smell burning in my hostel room,ELECTRICAL,HIGH
+cupboard lock replaced as key lost,FURNITURE,MEDIUM
+drain clogged with hair dirt,CLEANLINESS,LOW
+extension cord burnt smell in my hostel room,ELECTRICAL,HIGH
+urgent milk expired sour taste please fix immediately,MESS_FOOD,LOW
+urgent cupboard door hinge broken please fix immediately,FURNITURE,MEDIUM
+urgent drinking water tastes like chlorine please fix immediately,MESS_FOOD,LOW
+urgent shower head broken need replacement please fix immediately,PLUMBING,MEDIUM
+urgent drinking water cooler filter dirty please fix immediately,OTHER,LOW
+bathroom extremely dirty needs cleaning,CLEANLINESS,MEDIUM
+fever thermometer broken in my hostel room,MEDICAL,MEDIUM
+rotten fruit served in breakfast in my hostel room,MESS_FOOD,LOW
+sewage backup in bathroom drain in my hostel room,PLUMBING,LOW
+urgent drain clogged with hair dirt please fix immediately,CLEANLINESS,LOW
+window pane cracked require replacement,FURNITURE,MEDIUM
+main power board on fire in my hostel room,ELECTRICAL,EMERGENCY
+urgent gym equipment broken please fix immediately,OTHER,MEDIUM
+water pressure very low in room,PLUMBING,LOW
+garbage not collected for days in my hostel room,CLEANLINESS,LOW
+urgent student fainted in the corridor emergency please fix immediately,MEDICAL,EMERGENCY
+food quality very poor inedible,MESS_FOOD,LOW
+urgent charging point sparking dangerous please fix immediately,ELECTRICAL,HIGH
+urgent notice board information outdated please fix immediately,OTHER,LOW
+power socket broken in room,ELECTRICAL,MEDIUM
+urgent harassment incident near entrance please fix immediately,SECURITY,LOW
+water leaking from tap in bathroom in my hostel room,PLUMBING,LOW
+door handle came off in hand,FURNITURE,LOW
+urgent litter scattered near hostel entrance please fix immediately,CLEANLINESS,LOW
+power socket not working in room in my hostel room,ELECTRICAL,MEDIUM
+internet speed very slow,INTERNET,LOW
+spider webs everywhere ceiling,CLEANLINESS,LOW
+extension cord burnt smell,ELECTRICAL,HIGH
+washroom very smelly unbearable in my hostel room,CLEANLINESS,LOW
+unable to browse websites in my hostel room,INTERNET,LOW
+water overflowing from tank in my hostel room,PLUMBING,LOW
+allergic reaction require treatment,MEDICAL,MEDIUM
+inverter beeping continuously,ELECTRICAL,LOW
+main gate lock broken in my hostel room,SECURITY,MEDIUM
+tube light requires replacement,ELECTRICAL,MEDIUM
+cockroaches in room require pest control,CLEANLINESS,MEDIUM
+urgent desk drawer stuck cannot open please fix immediately,FURNITURE,LOW
+urgent ants infestation in cupboard please fix immediately,CLEANLINESS,LOW
+urgent food lacking salt taste bland please fix immediately,MESS_FOOD,LOW
+suggestion feedback not addressed,OTHER,LOW
+urgent food quality very poor inedible please fix immediately,MESS_FOOD,LOW
+fire alarm ringing smoke detected in my hostel room,SECURITY,EMERGENCY
+fire alarm ringing smoke detected,SECURITY,EMERGENCY
+wifi keeps disconnecting repeatedly,INTERNET,LOW
+lost my wallet in common area,SECURITY,LOW
+lighting poor in corridor unsafe,SECURITY,LOW
+suggestion feedback not addressed in my hostel room,OTHER,LOW
+water heater making strange noise,PLUMBING,LOW
+urgent unable to browse websites please fix immediately,INTERNET,LOW
+high ping making study impossible in my hostel room,INTERNET,LOW
+router not responding need restart,INTERNET,MEDIUM
+pest control needed for bed bugs in my hostel room,CLEANLINESS,MEDIUM
+shower water coming out dirty,PLUMBING,LOW
+iron press not heating,OTHER,LOW
+garbage not collected for days,CLEANLINESS,LOW
+desk drawer stuck cannot open in my hostel room,FURNITURE,LOW
+urgent laundry machine not working please fix immediately,OTHER,MEDIUM
+emergency exit blocked in my hostel room,SECURITY,EMERGENCY
+urgent lights flickering frequently please fix immediately,ELECTRICAL,LOW
+food poisoning after dinner emergency in my hostel room,MESS_FOOD,EMERGENCY
+toilet seat broken unhygienic in my hostel room,CLEANLINESS,MEDIUM
+allergic reaction need treatment in my hostel room,MEDICAL,MEDIUM
+urgent need doctor urgent health issue please fix immediately,MEDICAL,MEDIUM
+total internet blackout in block in my hostel room,INTERNET,LOW
+switchboard loose falling off in my hostel room,ELECTRICAL,LOW
+urgent main water line burst flooding corridor please fix immediately,PLUMBING,HIGH
+flush tank leaking water onto floor in my hostel room,PLUMBING,LOW
+unpleasant odor coming from drain in my hostel room,CLEANLINESS,LOW
+urgent high fever and shivering please fix immediately,MEDICAL,LOW
+urgent fan making loud grinding noise please fix immediately,ELECTRICAL,LOW
+urgent vending machine ate my money please fix immediately,OTHER,LOW
+high fever and shivering in my hostel room,MEDICAL,LOW
+wifi not working in room in my hostel room,INTERNET,MEDIUM
+chair leg loose unstable in my hostel room,FURNITURE,LOW
+dustbin overflowing for week in my hostel room,CLEANLINESS,LOW
+asthma attack urgent medical help in my hostel room,MEDICAL,EMERGENCY
+urgent shower water coming out dirty please fix immediately,PLUMBING,LOW
+complaint box full not emptied,OTHER,LOW
+corridor not swept daily,CLEANLINESS,LOW
+lights flickering frequently in my hostel room,ELECTRICAL,LOW
+urgent food quantity insufficient please fix immediately,MESS_FOOD,LOW
+water heater making strange noise in my hostel room,PLUMBING,LOW
+urgent cannot connect to hostel wifi please fix immediately,INTERNET,LOW
+bathroom extremely dirty needs cleaning in my hostel room,CLEANLINESS,MEDIUM
+food quantity insufficient,MESS_FOOD,LOW
+window glass covered thick dust,CLEANLINESS,LOW
+window grill rusted and loose in my hostel room,FURNITURE,LOW
+toilet flush not working properly,PLUMBING,MEDIUM
+urgent suggestion feedback not addressed please fix immediately,OTHER,LOW
+urgent window pane cracked need replacement please fix immediately,FURNITURE,MEDIUM
+toilet seat broken unhygienic,CLEANLINESS,MEDIUM
+food lacking salt taste bland in my hostel room,MESS_FOOD,LOW
+bed frame broken dangerous,FURNITURE,HIGH
+urgent sewage backup in bathroom drain please fix immediately,PLUMBING,LOW
+power cut affecting single room only,ELECTRICAL,LOW
+caterer staff not wearing gloves in my hostel room,MESS_FOOD,LOW
+urgent corridor not swept daily please fix immediately,CLEANLINESS,LOW
+urgent undercooked chicken served please fix immediately,MESS_FOOD,LOW
+urgent strangers roaming corridor suspicious please fix immediately,SECURITY,LOW
+security guard absent at night in my hostel room,SECURITY,LOW
+urgent study table lamp not working please fix immediately,FURNITURE,MEDIUM
+bed making creaking noise,FURNITURE,LOW
+urgent wifi signal dropping every 5 minutes please fix immediately,INTERNET,LOW
+urgent complaint box full not emptied please fix immediately,OTHER,LOW
+bed sheets not changed long time,CLEANLINESS,LOW
+urgent network cable cut or broken please fix immediately,INTERNET,MEDIUM
+corridor not swept daily in my hostel room,CLEANLINESS,LOW
+urgent voltage fluctuation damaging devices please fix immediately,ELECTRICAL,LOW
+water overflowing from tank,PLUMBING,LOW
+lan cable port damaged in my hostel room,INTERNET,LOW
+study table lamp not working,FURNITURE,MEDIUM
+door handle came off in hand in my hostel room,FURNITURE,LOW
+spider webs eextremelywhere ceiling,CLEANLINESS,LOW
+vending machine ate my money,OTHER,LOW
+urgent video calls lagging buffering please fix immediately,INTERNET,LOW
+urgent gym fan not working please fix immediately,OTHER,MEDIUM
+guard sleeping during duty hours,SECURITY,LOW
+internet speed very slow in my hostel room,INTERNET,LOW
+urgent fever thermometer broken please fix immediately,MEDICAL,MEDIUM
+hostel timing rules unclear in my hostel room,OTHER,LOW
+urgent internet down since morning please fix immediately,INTERNET,LOW
+urgent power cut affecting single room only please fix immediately,ELECTRICAL,LOW
+ants infestation in cupboard,CLEANLINESS,LOW
+urgent drawer handle broken missing please fix immediately,FURNITURE,MEDIUM
+mold growing on walls bathroom,CLEANLINESS,LOW
+bleeding heavily from deep cut in my hostel room,MEDICAL,LOW
+toilet flush not working properly in my hostel room,PLUMBING,MEDIUM
+hostel gate left open in my hostel room,SECURITY,LOW
+urgent water heater making strange noise please fix immediately,PLUMBING,LOW
+common room ac leaking in my hostel room,OTHER,LOW
+urgent guard sleeping during duty hours please fix immediately,SECURITY,LOW
+urgent hot water not available in morning please fix immediately,PLUMBING,LOW
+urgent first aid box empty no supplies please fix immediately,MEDICAL,LOW
+laundry machine broken,OTHER,MEDIUM
+walls stained with spit or dirt,CLEANLINESS,LOW
+theft reported in wing b in my hostel room,SECURITY,LOW
+fan making loud grinding noise in my hostel room,ELECTRICAL,LOW
+lights flickering frequently,ELECTRICAL,LOW
+router not responding need restart in my hostel room,INTERNET,MEDIUM
+urgent window grill bars loose please fix immediately,SECURITY,LOW
+library books not returned,OTHER,LOW
+urgent rats seen in common area please fix immediately,CLEANLINESS,LOW
+urgent bathroom floor always wet leakage problem please fix immediately,PLUMBING,MEDIUM
+curtain rod bracket loose in my hostel room,FURNITURE,LOW
+stale food served yesterday leftover in my hostel room,MESS_FOOD,LOW
+urgent injury need immediate attention help please fix immediately,MEDICAL,EMERGENCY
+urgent high ping making study impossible please fix immediately,INTERNET,LOW
+wifi keeps disconnecting repeatedly in my hostel room,INTERNET,LOW
+strangers roaming corridor suspicious,SECURITY,LOW
+window grill rusted and loose,FURNITURE,LOW
+urgent bed making creaking noise please fix immediately,FURNITURE,LOW
+drawer handle broken missing,FURNITURE,MEDIUM
+room key lost need replacement in my hostel room,SECURITY,MEDIUM
+urgent wifi range not reaching room please fix immediately,INTERNET,LOW
+urgent power socket not working in room please fix immediately,ELECTRICAL,MEDIUM
+lost my wallet in common area in my hostel room,SECURITY,LOW
+cctv camera not working,SECURITY,MEDIUM
+power socket not working in room,ELECTRICAL,MEDIUM
+video calls lagging buffering,INTERNET,LOW
+found insect in food emergency,MESS_FOOD,EMERGENCY
+floor sticky requires mopping,CLEANLINESS,MEDIUM
+cctv camera broken,SECURITY,MEDIUM
+mess utensils dirty unhygienic,MESS_FOOD,LOW
